@@ -1,0 +1,127 @@
+/* === Variables & resets (taken from your fragments) === */
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #2c3e50;
+    --background-color: #ecf0f1;
+    --text-color: #333;
+    --card-background: #fff;
+}
+
+:root {
+    --primary-color: #ff6b6b;
+    --secondary-color: #4ecdc4;
+    --accent-color: #ffd93d;
+    --text-color: #2d3436;
+    --light-text: #636e72;
+    --background-color: #f9f9f9;
+    --white: #ffffff;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    --border-radius: 12px;
+    --transition: all 0.3s ease;
+}
+
+/* Reset & Base Styles (from fragments) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+/* Additional CSS fragments from your input */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #202123;
+  font-family: "Manrope", sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  cursor: none;
+}
+
+::-webkit-scrollbar {
+  width: 11px;
+  padding: 10px;
+  background-color: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #106db9;
+  border-radius: 8px;
+  border: 2px solid rgba(0, 0, 0, 0);
+  background-clip: padding-box;
+  transition: background-color 500ms ease;
+}
+
+::-webkit-scrollbar-track {
+  padding: 10px;
+}
+
+/* Poppins-based fragment from input */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --primary-color: #C4A484;
+  --primary-color-dark: #C4A484;
+  --secondary-color: #2a80b3;
+  --text-dark: #333333;
+  --text-light: #f5f5f5;
+  --white: #ffffff;
+  --max-width: 1200px;
+}
+
+.section__container {
+  max-width: var(--max-width);
+  margin: auto;
+  padding: 5rem 1rem;
+}
+
+.section__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Header & nav basic rules from fragments */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Header and Navigation (ShoppyKart fragment) */
+#section1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #f8f9fa;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#heading1 {
+  font-size: 24px;
+  margin-right: 20px;
+}
